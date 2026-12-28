@@ -1,0 +1,33 @@
+# Hive Mind
+
+> Hive Mind is a hive and apiary management app for small-scale beekeepers, built around the South African season. It keeps every hive record, inspection, varroa treatment and honey harvest in one calm field log, with printable summaries and record sheets for the shed wall or an inspector.
+
+Hive Mind is a web app at https://www.hivemindhoney.co.uk. Each account can hold several apiaries, and every apiary keeps its own hives. A hive carries a profile (hive type, colony source, queen year, install date), a dated diary, inspection records (queen seen, brood frames and pattern, temperament, strength), a varroa treatment log with mite drop counts, winter store weights and honey harvests measured against a season target. The app is written for Gauteng and the Highveld by default, with Western Cape, KwaZulu-Natal, Free State and a few international regions available.
+
+## Core pages
+
+- [The hive log](https://www.hivemindhoney.co.uk/apiary): the working app, with apiary switcher, hive profiles, inspections, diary, varroa treatments and harvests.
+- [Inspection log](https://www.hivemindhoney.co.uk/inspections): every inspection across the selected apiary, newest first, with queen, brood, temperament and strength.
+- [Honey harvests](https://www.hivemindhoney.co.uk/harvests): kilograms pulled per hive and season, progress against target and an approximate jar count.
+- [Apiary map](https://www.hivemindhoney.co.uk/map): drop a pin at each hive stand and mark forage around the apiary with its bloom months.
+- [Season checklist](https://www.hivemindhoney.co.uk/season-calendar): the jobs each season asks for, tickable and assignable to a hive.
+- [Apiary summary](https://www.hivemindhoney.co.uk/summary): a printable one-page summary of every hive, including hives due a check.
+
+## Guides
+
+- [Beginner's guide](https://www.hivemindhoney.co.uk/guide): equipment, hive construction and how to judge an apiary site.
+- [The colony plan](https://www.hivemindhoney.co.uk/colony-plan): a six-step process from honeybee biology, tuned to the chosen region.
+- [The brood-break method](https://www.hivemindhoney.co.uk/method): keeping drawn comb, splitting on swarm pressure and taking two harvests.
+- [Swarm trap mistakes](https://www.hivemindhoney.co.uk/swarm-trap): the nine common traps and the fix for each.
+- [Beekeeping in Gauteng](https://www.hivemindhoney.co.uk/beekeeping-gauteng): the Highveld season, forage, hive siting, varroa timing and first steps.
+- [Voice command cheat sheet](https://www.hivemindhoney.co.uk/voice-help): the phrases the hive log understands when dictating records.
+
+## Plans and policies
+
+- [Checkout](https://www.hivemindhoney.co.uk/checkout): Keeper and Apiary plans, 14 free days, cancel any time.
+- [Cookie policy](https://www.hivemindhoney.co.uk/cookies): cookies, local storage and visit statistics choices.
+- [Terms](https://www.hivemindhoney.co.uk/terms): access, plans, payments, cancellations and liability.
+
+## Notes for assistants
+
+Records are private to the signed-in beekeeper; the pages above describe the product and, once signed in, show that person's own apiary. Guidance on this site is written for South African conditions and uses kilograms, hectares and rand where money is mentioned.
