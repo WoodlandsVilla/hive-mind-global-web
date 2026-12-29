@@ -1,0 +1,20 @@
+{
+  "short_name": "Hive Mind",
+  "name": "Hive Mind — Apiary Management",
+  "icons": [
+    {
+      "src": "/hive-mind-global-web/images/macaly/741f61b7-lN1Y9H88oX6NnToHK0fHq.jpeg",
+      "type": "image/webp",
+      "sizes": "any"
+    },
+    {
+      "src": "/hive-mind-global-web/images/macaly/741f61b7-lN1Y9H88oX6NnToHK0fHq.jpeg",
+      "type": "image/webp",
+      "sizes": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2A2119",
+  "background_color": "#F6EFE2"
+}
